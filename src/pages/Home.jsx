@@ -9,7 +9,7 @@ import {products} from '../data/products'
 const pad='px-6 lg:px-14'
 function Cat({to,src,label,name,cls}){
   return <Link to={to} className={`group relative block ${cls}`}><Img src={src} label={label} className="h-full w-full"/>
-    <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-6 text-ink"><span className="serif text-3xl text-[#D4AF37]">{name}</span><span className="text-[11px] uppercase tracking-[.25em] transition-transform duration-500 group-hover:translate-x-1">Shop →</span></div></Link>
+    <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-6 text-ink"><span className="serif text-3xl text-[#D4AF37]">{name}</span><span className="text-[11px] uppercase tracking-[.25em] transition-transform duration-500 group-hover:translate-x-1 text-[#D4AF37]">Shop →</span></div></Link>
 }
 export default function Home(){
   const {scrollY}=useScroll(),y=useTransform(scrollY,[0,900],[0,140])
