@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{@apply bg-ivory text-ink font-sans font-light antialiased overflow-x-hidden}
+.serif{font-family:'Cormorant Garamond',serif;font-weight:500}
+.btn,.btn-light,.btn-line{@apply inline-flex items-center justify-center rounded-xl px-8 py-4 text-[11px] uppercase tracking-[.25em] transition duration-500}
+.btn{@apply bg-ink text-ivory hover:bg-charcoal}
+.btn-light{@apply bg-ivory text-ink hover:bg-cream}
+.btn-line{@apply bg-transparent text-current ring-1 ring-current hover:bg-ivory hover:text-ink}
+.fld{@apply w-full rounded-xl bg-cream px-4 py-3.5 text-sm outline-none focus:ring-1 focus:ring-gold}
+.chip{@apply rounded-xl bg-cream px-4 py-2 text-xs transition}
+.chip-on{@apply bg-ink text-ivory}
+.eyebrow{@apply text-[11px] uppercase tracking-[.3em] text-gold}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
